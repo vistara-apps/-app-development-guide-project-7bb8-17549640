@@ -10,14 +10,14 @@
     "subtitle": "Built with Zara",
     "description": "Rankr is a Base Mini App built with Zara.",
     "iconUrl": "https://0co.to/images/zara-2.png",
-    "homeUrl": "https://7bb82d63-63f4-4c67-bde2-7428698ec2cb.vistara.dev",
-    "splashImageUrl": "https://dummyimage.com/200x200/0a0b0d/ffffff.png&text=Splash",
+    "homeUrl": "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app",
+    "splashImageUrl": "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app/splash.png",
     "splashBackgroundColor": "#000000",
-    "heroImageUrl": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Hero",
+    "heroImageUrl": "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app/image.png",
     "tagline": "Rankr",
     "screenshotUrls": [
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot1",
-      "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=Shot2"
+      "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app/screenshot.png",
+      "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app/screenshot.png"
     ],
     "primaryCategory": "social",
     "tags": [
@@ -25,6 +25,6 @@
       "miniapp",
       "onchainkit"
     ],
-    "webhookUrl": "https://7bb82d63-63f4-4c67-bde2-7428698ec2cb.vistara.dev/api/webhook"
+    "webhookUrl": "https://7bb82d6363f44c67bde27428698ec2cb-9bcg-elgfbn0es-vistara.vercel.app/api/webhook"
   }
 }
