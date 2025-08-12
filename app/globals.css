@@ -1,0 +1,80 @@
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 210 36% 96%;
+    --accent: 260 100% 60%;
+    --primary: 210 100% 50%;
+    --surface: 0 0% 100%;
+    --text-primary: 210 35% 35%;
+    --text-secondary: 210 35% 60%;
+    --border: 210 35% 90%;
+  }
+  
+  * {
+    box-sizing: border-box;
+  }
+  
+  body {
+    @apply bg-bg text-text-primary font-sans antialiased;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+@layer components {
+  .btn-primary {
+    @apply bg-primary hover:bg-primary/90 text-white px-lg py-md rounded-md transition-all duration-200 font-medium shadow-sm hover:shadow-md;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface hover:bg-surface/80 text-text-primary border border-border px-lg py-md rounded-md transition-all duration-200 font-medium shadow-sm hover:shadow-md;
+  }
+  
+  .btn-outline {
+    @apply border border-primary text-primary hover:bg-primary hover:text-white px-lg py-md rounded-md transition-all duration-200 font-medium;
+  }
+  
+  .card {
+    @apply bg-surface border border-border rounded-lg p-xl shadow-card;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-border rounded-md px-md py-md text-text-primary placeholder:text-text-secondary focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all duration-200;
+  }
+  
+  .select-field {
+    @apply bg-surface border border-border rounded-md px-md py-md text-text-primary focus:border-primary focus:outline-none focus:ring-2 focus:ring-primary/20 transition-all duration-200;
+  }
+  
+  .leaderboard-row {
+    @apply flex items-center justify-between p-md rounded-md hover:bg-bg/50 transition-colors duration-200;
+  }
+  
+  .rank-badge {
+    @apply bg-accent text-white text-sm font-bold px-md py-sm rounded-full min-w-[2rem] text-center;
+  }
+  
+  .score-display {
+    @apply text-primary font-semibold;
+  }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from { 
+    transform: translateY(10px); 
+    opacity: 0; 
+  }
+  to { 
+    transform: translateY(0); 
+    opacity: 1; 
+  }
+}
